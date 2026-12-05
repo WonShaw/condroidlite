@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Condroid Lite</title>
+  <meta name="description" content="Run multiple copies of your apps on Android, each with its own data and accounts. Two ways to do it: virtual spaces, or Android's work profile.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><img src="assets/icon.svg" alt="">Condroid Lite</a>
+    <div class="lang" id="lang">
+      <button type="button" class="lang-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+        <span class="lang-name">English</span>
+        <svg class="chev" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <ul class="lang-menu" role="listbox" aria-label="Language" hidden></ul>
+    </div>
+  </header>
+
+  <div class="hero">
+    <img src="assets/icon.svg" alt="">
+    <h1>Condroid Lite</h1>
+    <p class="lead" data-t="lead1">Run multiple copies of your apps on Android, each with its own data and accounts.</p>
+    <p class="lead" data-t="lead2">Two ways to do it: virtual spaces, or Android's work profile.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/WonShaw/condroidlite/releases/latest/download/CondroidLite.apk" data-t="download">Download APK</a>
+    </div>
+    <p class="fine"><a href="https://github.com/WonShaw/condroidlite/releases" data-t="older">Earlier versions</a></p>
+    <p class="fine" data-t="fine">Free · Android 13 or later</p>
+    <p class="fine" data-t="exp">Virtual spaces are experimental and haven't been widely tested with apps.</p>
+    <p class="note" data-t="note">A tool I made for my own use, shared for free with anyone who finds it useful.</p>
+  </div>
+
+  <footer>
+    © SiuTech · <a href="privacy.html" data-t="privacy">Privacy policy</a> · <a href="https://github.com/WonShaw/condroidlite/issues" data-t="feedback">Feedback</a>
+  </footer>
+</div>
+<script>
+// Every language of the app's, on this one page: the browser's, or the one picked (kept, if the browser lets it).
+const T = {
+"en": {
+"name": "English",
+"lead1": "Run multiple copies of your apps on Android, each with its own data and accounts.",
+"lead2": "Two ways to do it: virtual spaces, or Android's work profile.",
+"download": "Download APK",
+"fine": "Free · Android 13 or later",
+"exp": "Virtual spaces are experimental and haven't been widely tested with apps.",
+"note": "A tool I made for my own use, shared for free with anyone who finds it useful.",
+"privacy": "Privacy policy",
+"feedback": "Feedback",
+"older": "Earlier versions"
+},
+"zh-CN": {
+"name": "简体中文",
+"lead1": "在安卓手机上多开应用，每个分身都有独立的数据和账号。",
+"lead2": "支持虚拟空间和工作资料两种多开方式。",
+"download": "下载 APK",
+"fine": "免费 · 需要 Android 13 或更高版本",
+"exp": "虚拟空间为实验性功能，尚未经过广泛的兼容性测试。",
+"note": "这是我自己使用的工具，免费开放出来供大家使用。",
+"privacy": "隐私政策",
+"feedback": "反馈问题",
+"older": "历史版本"
+},
+"zh-TW": {
+"name": "繁體中文",
+"lead1": "在 Android 手機上多開應用程式，每個分身都有獨立的資料和帳號。",
+"lead2": "支援虛擬空間和工作資料夾兩種多開方式。",
+"download": "下載 APK",
+"fine": "免費 · 需要 Android 13 以上版本",
+"exp": "虛擬空間為實驗性功能，尚未經過廣泛的相容性測試。",
+"note": "這是我自己使用的工具，免費開放給大家使用。",
+"privacy": "隱私權政策",
+"feedback": "意見回饋",
+"older": "舊版本"
+},
+"ja": {
+"name": "日本語",
+"lead1": "Android でアプリを複数起動。それぞれに専用のデータとアカウントがあります。",
+"lead2": "方法は 2 つ: 仮想スペースか、Android の仕事用プロファイル。",
+"download": "APK をダウンロード",
+"fine": "無料 · Android 13 以降",
+"exp": "仮想スペースは試験運用中の機能で、アプリとの互換性テストは十分に行っていません。",
+"note": "自分用に作ったツールを、どなたでも無料で使えるよう公開しています。",
+"privacy": "プライバシー ポリシー",
+"feedback": "フィードバック",
+"older": "以前のバージョン"
+},
+"ko": {
+"name": "한국어",
+"lead1": "Android에서 앱을 여러 개 실행하세요. 각각 고유한 데이터와 계정을 가집니다.",
+"lead2": "가상 공간과 Android 직장 프로필, 두 가지 방식을 지원합니다.",
+"download": "APK 다운로드",
+"fine": "무료 · Android 13 이상",
+"exp": "가상 공간은 실험적 기능이며, 앱 호환성 테스트를 폭넓게 거치지 않았습니다.",
+"note": "직접 쓰려고 만든 도구를 누구나 무료로 쓸 수 있도록 공개합니다.",
+"privacy": "개인정보처리방침",
+"feedback": "의견 보내기",
+"older": "이전 버전"
+},
+"es": {
+"name": "Español",
+"lead1": "Ejecuta varias copias de tus apps en Android, cada una con sus propios datos y cuentas.",
+"lead2": "Dos formas de hacerlo: espacios virtuales o el perfil de trabajo de Android.",
+"download": "Descargar APK",
+"fine": "Gratis · Android 13 o posterior",
+"exp": "Los espacios virtuales son experimentales y no se han probado ampliamente con apps.",
+"note": "Una herramienta que hice para mi propio uso, compartida gratis con quien le sea útil.",
+"privacy": "Política de privacidad",
+"feedback": "Comentarios",
+"older": "Versiones anteriores"
+},
+"pt": {
+"name": "Português",
+"lead1": "Execute várias cópias dos seus apps no Android, cada uma com seus próprios dados e contas.",
+"lead2": "Duas maneiras: espaços virtuais ou o perfil de trabalho do Android.",
+"download": "Baixar APK",
+"fine": "Grátis · Android 13 ou mais recente",
+"exp": "Os espaços virtuais são experimentais e não foram amplamente testados com apps.",
+"note": "Uma ferramenta que fiz para uso próprio, compartilhada de graça com quem achar útil.",
+"privacy": "Política de privacidade",
+"feedback": "Feedback",
+"older": "Versões anteriores"
+},
+"fr": {
+"name": "Français",
+"lead1": "Lancez plusieurs copies de vos applis sur Android, chacune avec ses propres données et comptes.",
+"lead2": "Deux façons de faire : les espaces virtuels ou le profil professionnel d'Android.",
+"download": "Télécharger l'APK",
+"fine": "Gratuit · Android 13 ou version ultérieure",
+"exp": "Les espaces virtuels sont expérimentaux et n'ont pas été largement testés avec les applis.",
+"note": "Un outil que j'ai conçu pour mon propre usage, partagé gratuitement avec tous ceux à qui il peut servir.",
+"privacy": "Politique de confidentialité",
+"feedback": "Commentaires",
+"older": "Versions précédentes"
+},
+"de": {
+"name": "Deutsch",
+"lead1": "Mehrere Kopien deiner Apps auf Android ausführen, jede mit eigenen Daten und Konten.",
+"lead2": "Zwei Wege: virtuelle Bereiche oder das Arbeitsprofil von Android.",
+"download": "APK herunterladen",
+"fine": "Kostenlos · Android 13 oder neuer",
+"exp": "Virtuelle Bereiche sind experimentell und wurden nicht umfassend mit Apps getestet.",
+"note": "Ein Tool, das ich für mich selbst gebaut habe, kostenlos für alle, denen es nützt.",
+"privacy": "Datenschutzerklärung",
+"feedback": "Feedback",
+"older": "Frühere Versionen"
+},
+"ru": {
+"name": "Русский",
+"lead1": "Запускайте несколько копий приложений на Android, у каждой — свои данные и аккаунты.",
+"lead2": "Два способа: виртуальные пространства или рабочий профиль Android.",
+"download": "Скачать APK",
+"fine": "Бесплатно · Android 13 и новее",
+"exp": "Виртуальные пространства — экспериментальная функция, совместимость с приложениями широко не проверялась.",
+"note": "Инструмент, который я сделал для себя и бесплатно открыл для всех, кому он пригодится.",
+"privacy": "Политика конфиденциальности",
+"feedback": "Обратная связь",
+"older": "Предыдущие версии"
+},
+"id": {
+"name": "Bahasa Indonesia",
+"lead1": "Jalankan beberapa salinan aplikasi di Android, masing-masing dengan data dan akunnya sendiri.",
+"lead2": "Dua cara: ruang virtual atau profil kerja Android.",
+"download": "Download APK",
+"fine": "Gratis · Android 13 atau yang lebih baru",
+"exp": "Ruang virtual masih eksperimental dan belum diuji secara luas dengan aplikasi.",
+"note": "Alat yang saya buat untuk dipakai sendiri, dibagikan gratis untuk siapa saja yang membutuhkannya.",
+"privacy": "Kebijakan privasi",
+"feedback": "Masukan",
+"older": "Versi sebelumnya"
+},
+"vi": {
+"name": "Tiếng Việt",
+"lead1": "Chạy nhiều bản sao của ứng dụng trên Android, mỗi bản có dữ liệu và tài khoản riêng.",
+"lead2": "Hai cách: không gian ảo hoặc hồ sơ công việc của Android.",
+"download": "Tải APK",
+"fine": "Miễn phí · Android 13 trở lên",
+"exp": "Không gian ảo là tính năng thử nghiệm và chưa được kiểm tra rộng rãi với các ứng dụng.",
+"note": "Công cụ tôi làm để tự dùng, chia sẻ miễn phí cho bất kỳ ai thấy hữu ích.",
+"privacy": "Chính sách quyền riêng tư",
+"feedback": "Gửi phản hồi",
+"older": "Các phiên bản trước"
+},
+"th": {
+"name": "ไทย",
+"lead1": "เปิดแอปหลายชุดบน Android แต่ละชุดมีข้อมูลและบัญชีของตัวเอง",
+"lead2": "รองรับ 2 วิธี: พื้นที่เสมือน หรือโปรไฟล์งานของ Android",
+"download": "ดาวน์โหลด APK",
+"fine": "ฟรี · Android 13 ขึ้นไป",
+"exp": "พื้นที่เสมือนเป็นฟีเจอร์ทดลอง และยังไม่ได้ทดสอบความเข้ากันได้กับแอปอย่างกว้างขวาง",
+"note": "เครื่องมือที่ทำไว้ใช้เอง เปิดให้ทุกคนใช้ได้ฟรี",
+"privacy": "นโยบายความเป็นส่วนตัว",
+"feedback": "ส่งความคิดเห็น",
+"older": "เวอร์ชันก่อนหน้า"
+},
+"tr": {
+"name": "Türkçe",
+"lead1": "Uygulamalarınızın birden çok kopyasını Android'de çalıştırın; her birinin kendi verileri ve hesapları olur.",
+"lead2": "İki yol: sanal alanlar veya Android iş profili.",
+"download": "APK'yı indir",
+"fine": "Ücretsiz · Android 13 veya üstü",
+"exp": "Sanal alanlar deneyseldir ve uygulamalarla kapsamlı olarak test edilmemiştir.",
+"note": "Kendi kullanımım için yaptığım, işine yarayacak herkesle ücretsiz paylaştığım bir araç.",
+"privacy": "Gizlilik politikası",
+"feedback": "Geri bildirim",
+"older": "Önceki sürümler"
+},
+"ar": {
+"name": "العربية",
+"lead1": "شغّل عدة نسخ من تطبيقاتك على Android، لكل نسخة بياناتها وحساباتها الخاصة.",
+"lead2": "طريقتان: المساحات الافتراضية أو الملف الشخصي للعمل في Android.",
+"download": "تنزيل APK",
+"fine": "مجاني · Android 13 أو أحدث",
+"exp": "المساحات الافتراضية ميزة تجريبية ولم تُختبر على نطاق واسع مع التطبيقات.",
+"note": "أداة صنعتها لاستخدامي الشخصي، وأتيحها مجانًا لكل من يجدها مفيدة.",
+"privacy": "سياسة الخصوصية",
+"feedback": "إرسال ملاحظات",
+"older": "الإصدارات السابقة"
+},
+"hi": {
+"name": "हिन्दी",
+"lead1": "Android पर अपने ऐप्स की कई कॉपी चलाएं, हर कॉपी का अपना डेटा और खाता हो।",
+"lead2": "दो तरीके: वर्चुअल स्पेस या Android की वर्क प्रोफ़ाइल।",
+"download": "APK डाउनलोड करें",
+"fine": "मुफ़्त · Android 13 या उसके बाद का वर्शन",
+"exp": "वर्चुअल स्पेस प्रयोग के तौर पर है और ऐप्स के साथ इसकी व्यापक जांच नहीं हुई है।",
+"note": "यह टूल मैंने अपने इस्तेमाल के लिए बनाया था, अब सभी के लिए मुफ़्त है।",
+"privacy": "निजता नीति",
+"feedback": "सुझाव/शिकायत",
+"older": "पिछले वर्शन"
+}
+};
+function pick() {
+  try { const saved = localStorage.getItem("lang"); if (saved && T[saved]) return saved; } catch (e) {}
+  for (const l of navigator.languages || [navigator.language || "en"]) {
+    const s = l.toLowerCase();
+    if (s.startsWith("zh")) return /hk|mo|tw|hant/.test(s) ? "zh-TW" : "zh-CN";
+    const base = s.split("-")[0] === "in" ? "id" : s.split("-")[0];
+    if (T[base]) return base;
+  }
+  return "en";
+}
+function apply(lang) {
+  const t = T[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.querySelectorAll("[data-t]").forEach(e => { e.textContent = t[e.dataset.t]; });
+  document.querySelector(".lang-name").textContent = t.name;
+  menu.querySelectorAll("li").forEach(li => li.setAttribute("aria-selected", li.dataset.lang === lang));
+}
+
+// The language menu: a button showing the current one, and the list to pick another from.
+const box = document.getElementById("lang");
+const button = box.querySelector(".lang-btn");
+const menu = box.querySelector(".lang-menu");
+for (const [code, t] of Object.entries(T)) {
+  const li = document.createElement("li");
+  li.role = "option";
+  li.tabIndex = -1;
+  li.dataset.lang = code;
+  li.lang = code;
+  li.textContent = t.name;
+  menu.appendChild(li);
+}
+function open(show) {
+  menu.hidden = !show;
+  button.setAttribute("aria-expanded", show);
+  if (show) (menu.querySelector('[aria-selected="true"]') || menu.firstChild).focus();
+}
+function choose(lang) {
+  try { localStorage.setItem("lang", lang); } catch (e) {}
+  apply(lang);
+  open(false);
+  button.focus();
+}
+button.addEventListener("click", () => open(menu.hidden));
+menu.addEventListener("click", e => { const li = e.target.closest("li"); if (li) choose(li.dataset.lang); });
+menu.addEventListener("keydown", e => {
+  const items = [...menu.children], i = items.indexOf(document.activeElement);
+  if (e.key === "ArrowDown") { e.preventDefault(); items[Math.min(i + 1, items.length - 1)].focus(); }
+  else if (e.key === "ArrowUp") { e.preventDefault(); items[Math.max(i - 1, 0)].focus(); }
+  else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); if (i >= 0) choose(items[i].dataset.lang); }
+  else if (e.key === "Escape") { open(false); button.focus(); }
+});
+document.addEventListener("click", e => { if (!box.contains(e.target)) open(false); });
+apply(pick());
+</script>
+</body>
+</html>
